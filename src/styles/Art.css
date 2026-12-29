@@ -1,0 +1,15 @@
+#art .section-header { justify-content: space-between; }
+#art .section-header::after { order: 1; flex-grow: 1; width: auto; }
+.art-description { color: var(--slate); font-size: 20px; margin: -10px 0 30px; max-width: 600px; }
+.art-grid { column-count: 3; column-gap: 20px; }
+.art-grid > div { break-inside: avoid; margin-bottom: 20px; }
+.art-card { overflow: hidden; border-radius: 4px; background-color: var(--light-navy); transition: transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1); }
+.art-card:hover { transform: translateY(-5px); }
+.art-image { width: 100%; display: block; }
+@media (max-width: 768px) {
+  .art-grid { column-count: 2; }
+  #art .section-header { flex-wrap: wrap; }
+  #art .section-header::after { display: none; }
+  #art .explore-link { width: 100%; margin: 5px 0 0; }
+}
+@media (max-width: 480px) { .art-grid { column-count: 1; } }

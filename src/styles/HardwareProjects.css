@@ -1,0 +1,15 @@
+#hardware-projects .projects-card { cursor: pointer; }
+.project-image-container {
+  margin: -2rem -1.75rem 1.5rem;
+  overflow: hidden;
+  border-radius: 16px 16px 0 0;
+  aspect-ratio: 1 / 1;
+}
+.project-image { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.projects-card:hover .project-image { transform: scale(1.05); }
+.transparent-card { background-color: transparent !important; border: 1px solid var(--lightest-navy); }
+.transparent-card:hover { background-color: rgba(2, 12, 27, 0.7) !important; }
+.full-log-link { color: var(--green-bright); font-size: 16px; margin: -20px 0 16px; transition: transform 0.25s; }
+.full-log-link::after { content: "\2192"; margin-left: 5px; }
+.projects-card:hover .full-log-link { transform: translateX(5px); }
+.card-badge-link { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; color: #ffd166; margin-bottom: 8px; }

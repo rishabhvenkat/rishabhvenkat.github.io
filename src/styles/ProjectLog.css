@@ -1,0 +1,32 @@
+.project-log-page { max-width: 800px; margin: 0 auto; padding: 100px 0 80px; min-height: 100vh; }
+.project-log-page .section-header::after { display: none; }
+.project-log-page .section-title { font-size: 28px; }
+.back-button { color: var(--green-bright); margin-right: 16px; display: inline-flex; }
+.project-log-header { text-align: center; margin: 40px 0 60px; }
+.project-log-title { font-size: 42px; font-weight: bold; color: var(--white); line-height: 1.2; }
+.project-log-date { font-size: 18px; color: var(--green-bright); letter-spacing: 2px; margin-bottom: 24px; }
+.project-log-description { color: var(--slate); font-size: 20px; line-height: 1.6; max-width: 650px; margin: 0 auto; }
+.project-log-hero-wrapper { margin: 40px auto 0; max-width: 90%; }
+.project-log-hero-container { border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px -20px rgba(2, 12, 27, 0.7); }
+.project-log-hero { width: 100%; display: block; }
+.project-log-hero-caption { color: var(--slate); font-style: italic; margin-top: 14px; }
+.log-step { margin-bottom: 56px; }
+.log-step-title { font-size: 28px; font-weight: bold; color: var(--lightest-slate); margin-bottom: 16px; }
+.log-text { color: var(--slate); font-size: 19px; line-height: 1.7; }
+.log-image { width: 100%; border-radius: 10px; margin: 12px 0 20px; display: block; }
+.log-tip {
+  border-left: 3px solid var(--green-bright);
+  background: var(--green-tint);
+  padding: 14px 18px;
+  border-radius: 0 8px 8px 0;
+  color: var(--light-slate);
+  font-size: 18px;
+  margin: 16px 0 20px;
+}
+.log-tip-label { color: var(--green-bright); font-weight: bold; text-transform: uppercase; letter-spacing: 1px; font-size: 13px; margin-right: 10px; }
+.log-list-title { color: var(--lightest-slate); font-size: 19px; font-weight: bold; margin-bottom: 8px; }
+.log-list ul { list-style: none; padding: 0; margin: 0 0 20px; }
+.log-list li { position: relative; padding: 0 0 8px 24px; color: var(--slate); font-size: 18px; }
+.log-list li::before { content: "▹"; color: var(--green-bright); position: absolute; left: 0; }
+.log-back-bottom { font-size: 18px; }
+@media (max-width: 600px) { .project-log-title { font-size: 30px; } .project-log-page .section-title { font-size: 22px; } }

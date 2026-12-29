@@ -1,0 +1,16 @@
+.navbar {
+  background-color: var(--navy) !important;
+  border-bottom: 1px solid var(--lightest-navy);
+  font-weight: bold;
+}
+.nav-container { padding: 0 26px; max-width: 1440px; }
+.navbar-brand { color: var(--lightest-slate) !important; margin-right: 24px; }
+.navbar-brand:hover, .nav-link:hover { color: var(--green-bright) !important; }
+.nav-link { color: var(--lightest-slate) !important; font-size: 15px; display: flex; align-items: center; }
+.nav-icons { margin-right: 130px; }
+.navbar-toggler:focus { box-shadow: none; }
+
+@media (max-width: 991px) {
+  .nav-icons { margin-right: 0; flex-direction: row; gap: 18px; }
+  .nav-link { padding: 12px 0; }
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.vercel
+.env*
+
+# original photos (web copies live in public/assets)
+/Rishabh.jpeg
+/Rishabh_2.jpeg

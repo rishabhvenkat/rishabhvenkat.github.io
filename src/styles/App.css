@@ -1,0 +1,38 @@
+.App {
+  font-family: "NTR", sans-serif;
+  background-color: var(--navy);
+  color: var(--lightest-slate);
+  min-height: 100vh;
+}
+
+a { text-decoration: none !important; color: var(--green-bright); transition: color 0.2s; }
+a:hover { color: var(--lightest-slate); }
+::selection { background: var(--lightest-navy); }
+
+#content { width: 100%; padding: 0 24px; }
+
+section:not(#intro) { margin: auto; max-width: 1000px; padding: 80px 0; }
+
+.section-header { display: flex; align-items: center; padding-bottom: 20px; width: 100%; }
+.section-header::after {
+  content: "";
+  display: block;
+  width: 300px;
+  height: 1px;
+  margin-left: 20px;
+  background-color: var(--lightest-navy);
+}
+.section-title { color: var(--lightest-slate); font-size: 46px; font-weight: bold; }
+
+#credits {
+  text-align: center;
+  color: var(--slate);
+  font-size: 16px;
+  padding: 60px 0 40px;
+}
+
+@media (max-width: 800px) {
+  section:not(#intro) { padding: 60px 0; }
+  .section-header::after { display: none; }
+  .section-title { font-size: 32px; }
+}
